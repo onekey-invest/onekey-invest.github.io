@@ -99,7 +99,7 @@
    1.9
   ]
  ],
- "usd_ret": -0.018146,
+ "usd_ret": -0.018264,
  "sp_usd_ret": -0.041965,
  "fx0": 1356.84,
  "fx1": 1331.47,
@@ -140,8 +140,8 @@
     true
    ]
   ],
-  "krw_unhedged_ret": -0.036505,
-  "krw_ret": -0.02871
+  "krw_unhedged_ret": -0.036621,
+  "krw_ret": -0.028826
  },
  "short_examples": [],
  "long_examples": []
