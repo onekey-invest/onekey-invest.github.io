@@ -9,11 +9,11 @@
  "stock_share": 1.0,
  "top": [
   [
-   "MSFT",
+   "NVDA",
    3.0
   ],
   [
-   "NVDA",
+   "AAPL",
    3.0
   ],
   [
@@ -21,7 +21,7 @@
    3.0
   ],
   [
-   "AAPL",
+   "MSFT",
    3.0
   ],
   [
@@ -99,7 +99,7 @@
    1.9
   ]
  ],
- "usd_ret": -0.018283,
+ "usd_ret": -0.018276,
  "sp_usd_ret": -0.041965,
  "fx0": 1356.84,
  "fx1": 1331.47,
@@ -140,8 +140,8 @@
     true
    ]
   ],
-  "krw_unhedged_ret": -0.036639,
-  "krw_ret": -0.028845
+  "krw_unhedged_ret": -0.036632,
+  "krw_ret": -0.028837
  },
  "short_examples": [],
  "long_examples": []
